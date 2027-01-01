@@ -15,8 +15,8 @@
 import { compile, opllVoice, psgVoice, rhythmVoice, type App, type Context, type ScrollBand } from "fantasy-msx";
 import type { WorkFactory } from "@fanm/work";
 
-const TEMPO = 120;
-const BAR = (3600 / TEMPO) * 4;  // 一小節のフレーム数（120）
+const TEMPO = 150;
+const BAR = (3600 / TEMPO) * 4;  // 一小節のフレーム数（96）。テンポは曲に合わせて選ぶ
 const PART_BARS = 4;            // 一つのパートの小節数
 const FIELD = 196;               // ここより上がパートの絵。下は流れる文字の帯
 const BAND = 8;                  // 揺れのパートで、帯一本の高さ
